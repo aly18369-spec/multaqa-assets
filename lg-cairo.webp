@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الصفحة غير موجودة — الملتقى الجنة</title>
+<meta name="robots" content="noindex">
+<style>
+html,body{margin:0;height:100%}
+body{background:#0f3d2e;color:#f5efe0;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;
+ display:flex;align-items:center;justify-content:center;text-align:center;padding:24px}
+.box{max-width:420px;border:2px solid #c9a227;border-radius:18px;padding:28px 22px;background:rgba(0,0,0,.18)}
+h1{margin:0 0 10px;font-size:22px;color:#e8c766}
+p{margin:0 0 18px;font-size:15px;line-height:1.8;opacity:.92}
+a{display:inline-block;margin:0 6px;padding:9px 18px;border-radius:999px;border:1px solid #c9a227;
+ color:#f5efe0;text-decoration:none;font-size:14px}
+a:hover{background:#c9a227;color:#0f3d2e}
+</style>
+</head>
+<body>
+<div class="box">
+  <h1>الصفحة غير موجودة</h1>
+  <p>الرابط اللي طلبته مش موجود على الموقع.</p>
+  <a href="/">الرئيسية</a>
+  <a href="/mushaf/">المصحف</a>
+</div>
+</body>
+</html>
